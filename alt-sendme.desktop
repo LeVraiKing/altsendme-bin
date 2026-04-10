@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=AltSendme
+Comment=Frictionless peer-to-peer file transfer
+Exec=alt-sendme
+Icon=alt-sendme
+Type=Application
+Categories=Network;FileTransfer;
